@@ -2,6 +2,8 @@
 
 English · [繁體中文](README.zh_tw.md)
 
+**[AOS Architecture Specification v1](ARCHITECTURE.md)**
+
 ![A desktop computer with AOS on the screen.][desktop]
 
 AOS is a proposed operating system for AI agents. The goal is simple:

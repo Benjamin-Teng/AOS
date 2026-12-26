@@ -2,6 +2,8 @@
 
 [English](README.md) · 繁體中文
 
+**[AOS 架構規格書第一版](ARCHITECTURE.zh_tw.md)**
+
 ![桌上型電腦的螢幕顯示 AOS 字樣。][desktop]
 
 AOS 是為 AI Agent 構想的作業系統。我們希望你換了工具或電腦，
