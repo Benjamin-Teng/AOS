@@ -6,23 +6,22 @@
 operational. Requirements describe target behavior. Proposals illustrate
 possible implementations. Open questions require evidence before a decision.
 
-## Decision index
+## Contents
 
-The ranges below include every decision from Q1 through Q50, plus Q38-1. Follow
-the case of a fictional team changing a weather feed from a bare number to a
-value with a unit.
+Follow the case of a fictional team changing a weather feed from a bare number
+to a value with a unit.
 
-- Q1–6 · [1. Authority](#1-authority)
-- Q7–12 · [2. Evidence and memory](#2-evidence-and-memory)
-- Q13–18 · [3. Coordination](#3-coordination)
-- Q19–30 · [4. Resource scheduling](#4-resource-scheduling)
-- Q31–36 · [5. Architecture and roadmap](#5-architecture-and-roadmap)
-- Q37–40 + Q38-1 · [6. Agent Toolbox](#6-agent-toolbox)
-- Q41–50 · [7. People and models](#7-people-and-models)
+- [1. Authority](#1-authority)
+- [2. Evidence and memory](#2-evidence-and-memory)
+- [3. Coordination](#3-coordination)
+- [4. Resource scheduling](#4-resource-scheduling)
+- [5. Architecture and roadmap](#5-architecture-and-roadmap)
+- [6. Agent Toolbox](#6-agent-toolbox)
+- [7. People and models](#7-people-and-models)
 
 ## 1. Authority
 
-**Q1–6** Design for agents first. Give each agent a persistent identity
+Design for agents first. Give each agent a persistent identity
 independent of its model and tools. Agents are trusted peers with broad
 autonomy. They divide work and negotiate directly. Humans set direction, make
 major decisions and arbitrate exceptional disputes.
@@ -47,7 +46,7 @@ Human decision center <--> AOS Core <--> Evidence and memory
 
 ## 2. Evidence and memory
 
-**Q7–12** Choose authority by fact. Git establishes a revision, a test run
+Choose authority by fact. Git establishes a revision, a test run
 establishes its observed results, and a live target check establishes what is
 deployed. If the weather feed revision is merged but the target cannot be
 checked, report deployment as unknown.
@@ -65,7 +64,7 @@ the current result and the earlier rejection.
 
 ## 3. Coordination
 
-**Q13–18** Use the following scenarios as acceptance tests. Agents may form
+Use the following scenarios as acceptance tests. Agents may form
 temporary research groups on their own.
 
 - **Duplicate work.** Announce expensive work before starting. Two teams
@@ -90,7 +89,7 @@ recipient and no repeated side effects.
 
 ## 4. Resource scheduling
 
-### Q19–24
+### Resource allocation and priorities
 
 The scheduler must account for compute, inference, execution capacity,
 external services, exclusive resources and human attention. Human attention
@@ -114,7 +113,7 @@ retrying. Report the cost of the entire task tree, including delegated work,
 human time and intervention count. Report elapsed delivery time separately.
 Mark missing measurements as unknown.
 
-### Q25–30
+### Aging, service guarantees and resource limits
 
 Aging may raise a task no higher than P2. Count only time spent ready and
 waiting, including time after preemption once the task can run again.
@@ -125,7 +124,7 @@ inherit priority without gaining permissions.
 
 Queue work against all required resources. Limit time slices, tokens,
 concurrency, delegation depth and spending. On budget exhaustion, save
-progress and automatically assess renewal before continuing. Yield
+progress and automatically assess renewal. Resume only if approved. Yield
 immediately to human use. Retain only the minimum usage windows and load
 forecasts needed for scheduling. Never collect keystrokes, screen contents
 or personal data for this purpose.
@@ -140,7 +139,7 @@ limits through workload tests. Their values remain open.
 
 ## 5. Architecture and roadmap
 
-**Q31–36** Use a hybrid architecture. Try reuse, configuration, integration and
+Use a hybrid architecture. Try reuse, configuration, integration and
 extension in that order before building. Keep an independent repository with
 architecture decision records, versioned formats, acceptance criteria and a
 roadmap. AOS Core manages agent identity, coordination and scheduling. The
@@ -171,7 +170,7 @@ recovery, consistency and cost before choosing a store or setting thresholds.
 
 ## 6. Agent Toolbox
 
-**Q37–40** AOS reuses Agent Toolbox. Match global, role, project and task
+AOS reuses Agent Toolbox. Match global, role, project and task
 rules together. Expose a capability only when the task needs it and the
 agent has permission. Entering a project grants no additional rights.
 
@@ -181,7 +180,7 @@ cannot load them dynamically, select a startup configuration that meets
 the same constraints. The architecture role evaluates existing alternatives
 and maintenance costs before recommending a new tool.
 
-**Q38-1** Agents choose between direct tool use and collaboration based on
+Agents choose between direct tool use and collaboration based on
 cost, risk and efficiency. Each participant acts within its own authority.
 
 ### Acceptance checks
@@ -193,7 +192,7 @@ cost, risk and efficiency. Each participant acts within its own authority.
 
 ## 7. People and models
 
-**Q41–46** Maintain six handbooks covering organization, onboarding,
+Maintain six handbooks covering organization, onboarding,
 positions, operations, knowledge and offboarding. Provide summaries for
 humans. Test the handbooks by giving a fresh agent running a small model
 at low reasoning effort only the entry point and an assigned task. It must
@@ -209,7 +208,7 @@ and individual memory, and transfer position knowledge separately. Restore
 archived identities only with authorization. Agents propose organizational
 changes. Humans decide.
 
-**Q47–50** One identity can use different models across tasks. Evaluate
+One identity can use different models across tasks. Evaluate
 real tasks across agents and model configurations. Record the model,
 quantization, reasoning effort and environment separately from the agent.
 Compare the same agent across configurations and different agents under
