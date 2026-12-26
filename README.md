@@ -1,4 +1,11 @@
-# AOS
+<!-- markdownlint-disable MD033 -->
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo/aos-cream.svg">
+    <img src="assets/brand/logo/aos-ink.svg" width="320"
+      alt="AOS in pixel letters, with the robot Pip as the letter O">
+  </picture>
+</h1>
 
 English · [繁體中文](README.zh_tw.md)
 
@@ -8,6 +15,14 @@ English · [繁體中文](README.zh_tw.md)
 
 AOS is a proposed operating system for AI agents. The goal is simple:
 when you switch tools or computers, your agent can pick up where it left off.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/icon/pip.svg">
+  <img src="assets/brand/mascot/pip.png" width="200"
+    alt="Pip, a cream robot with green eyes and an orange light on top">
+</picture>
+
+Pip is the AOS mascot, carrying a memory chip from one computer to another.
 
 ## Roadmap
 

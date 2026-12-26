@@ -1,4 +1,11 @@
-# AOS
+<!-- markdownlint-disable MD033 -->
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo/aos-cream.svg">
+    <img src="assets/brand/logo/aos-ink.svg" width="320"
+      alt="像素風格的 AOS 字標，中間的 O 是機器人 Pip">
+  </picture>
+</h1>
 
 [English](README.md) · 繁體中文
 
@@ -8,6 +15,14 @@
 
 AOS 是為 AI Agent 構想的作業系統。我們希望你換了工具或電腦，
 同一位 Agent 仍能從上次停下的地方繼續工作。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/icon/pip.svg">
+  <img src="assets/brand/mascot/pip.png" width="200"
+    alt="Pip，米白色的像素機器人，有綠色眼睛，頭頂亮著橘燈">
+</picture>
+
+Pip 是 AOS 的吉祥物，帶著記憶晶片從一台電腦走到另一台。
 
 ## 發展路線圖
 
