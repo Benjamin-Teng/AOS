@@ -1,28 +1,35 @@
-<!-- markdownlint-disable MD033 -->
-<h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo/aos-cream.svg">
-    <img src="assets/brand/logo/aos-ink.svg" width="320"
-      alt="像素風格的 AOS 字標，中間的 O 是機器人 Pip">
-  </picture>
-</h1>
+<!-- markdownlint-disable MD033 MD041 -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/poster/hero-dark.png">
+  <img src="assets/poster/hero-light.png" width="100%"
+    alt="AOS。One agent. Many computers.（同一位 Agent，許多台電腦）圍著紅圍巾的米白色像素機器人 Pip，在桌上型電腦旁揮手。">
+</picture>
+
+# AOS：為 AI Agent 構想的作業系統
 
 [English](README.md) · 繁體中文
 
 **[AOS 架構規格書第一版](ARCHITECTURE.zh_tw.md)**
 
-![桌上型電腦的螢幕顯示 AOS 字樣。][desktop]
-
-AOS 是為 AI Agent 構想的作業系統。我們希望你換了工具或電腦，
-同一位 Agent 仍能從上次停下的地方繼續工作。
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/icon/pip.svg">
-  <img src="assets/brand/mascot/pip.png" width="200"
-    alt="Pip，米白色的像素機器人，有綠色眼睛，頭頂亮著橘燈">
-</picture>
+我們希望你換了工具或電腦，同一位 Agent 仍能從上次停下的地方繼續工作。
 
 Pip 是 AOS 的吉祥物，帶著記憶晶片從一台電腦走到另一台。
+
+## 願景
+
+AOS 想做到下面三件事，目前都還沒做出來。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/poster/vision-dark.svg">
+  <img src="assets/poster/vision-light.svg" width="100%"
+    alt="三格插圖，每格都標著 VISION（願景）。1：Pip 出現在桌機螢幕，接著出現在筆電上。
+    2：畫著時鐘的記憶晶片，兩側是實心與空心方塊。
+    3：一台電腦連到手機、AI 伺服器與儲存設備。">
+</picture>
+
+1. **身分（Identity）**：不論換到哪台電腦，都會是同一位 Agent。
+2. **記憶（Memory）**：工作歷史與排程會跟著 Agent 走，像隨身帶著一塊晶片。
+3. **基礎設施（Infrastructure）**：一台電腦將能連到多種硬體節點。圖中的 AI 伺服器只是舉例。
 
 ## 發展路線圖
 
@@ -46,5 +53,4 @@ Pip 是 AOS 的吉祥物，帶著記憶晶片從一台電腦走到另一台。
 每台硬體都能成為 Agent 可調度的工具節點。
 例如，Agent 可以在你的桌機上工作，把需要大量運算的任務交給 AI 伺服器。
 
-[desktop]: assets/aos-desktop.png
 [islands]: assets/aos-islands.png
