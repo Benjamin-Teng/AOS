@@ -2,7 +2,8 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/poster/hero-dark.png">
   <img src="assets/poster/hero-light.png" width="100%"
-    alt="AOS。One agent. Many computers.（同一位 Agent，許多台電腦）圍著紅圍巾的米白色像素機器人 Pip，在桌上型電腦旁揮手。">
+    alt="AOS。One agent. Many computers.（同一位 Agent，許多台電腦）圍著紅圍巾的米白色像素機器人 Pip，在桌上型電腦旁揮手。
+    電腦螢幕裡也有一對同樣的綠眼睛。">
 </picture>
 
 # AOS：為 AI Agent 構想的作業系統
@@ -22,7 +23,7 @@ AOS 想做到下面三件事，目前都還沒做出來。
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/poster/vision-dark.svg">
   <img src="assets/poster/vision-light.svg" width="100%"
-    alt="三格插圖，每格都標著 VISION（願景）。1：Pip 出現在桌機螢幕，接著出現在筆電上。
+    alt="三個願景的插圖。1：Pip 出現在桌機螢幕，接著出現在筆電上。
     2：畫著時鐘的記憶晶片，兩側是實心與空心方塊。
     3：一台電腦連到手機、AI 伺服器與儲存設備。">
 </picture>

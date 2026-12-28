@@ -3,7 +3,8 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/poster/hero-dark.png">
   <img src="assets/poster/hero-light.png" width="100%"
     alt="AOS. One agent. Many computers. Pip, a cream pixel robot in a red scarf,
-    waves beside a desktop computer.">
+    waves beside a desktop computer. A matching pair of green eyes
+    looks out from its screen.">
 </picture>
 
 # AOS: a proposed operating system for AI agents
@@ -24,8 +25,8 @@ These three ideas are where AOS is headed. None of them is built yet.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/poster/vision-dark.svg">
   <img src="assets/poster/vision-light.svg" width="100%"
-    alt="Three pictures, each marked Vision. 1: Pip on a desktop screen, then
-    on a laptop. 2: a memory chip with a clock, between filled and empty
+    alt="Pictures of the three ideas. 1: Pip on a desktop screen, then on a
+    laptop. 2: a memory chip with a clock, between filled and empty
     blocks. 3: a computer wired to a phone, an AI server, and a storage box.">
 </picture>
 
